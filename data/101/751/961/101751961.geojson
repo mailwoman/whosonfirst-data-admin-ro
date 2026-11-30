@@ -14,6 +14,13 @@
     "lbl:longitude":27.359078,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 8581467: \"Slobozia\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/8581467"
+        }
+    ],
     "mps:latitude":44.563269,
     "mps:longitude":27.359078,
     "mz:hierarchy_label":1,
@@ -315,6 +322,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":8581467,
         "gp:id":880646,
         "qs_pg:id":3,
         "ro-ancpi:id":92667,
@@ -345,7 +353,7 @@
     "wof:lang_x_spoken":[
         "ron"
     ],
-    "wof:lastmodified":1690858002,
+    "wof:lastmodified":1796066469,
     "wof:name":"Slobozia",
     "wof:parent_id":85687621,
     "wof:placetype":"locality",

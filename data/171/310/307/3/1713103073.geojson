@@ -14,6 +14,12 @@
     "lbl:longitude":22.949098,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1713103073 name=Comuna Ple\u0219cu\u021ba language=ron privateuse=preferred: \"The record sits at 46.358,22.949 in Alba (the Ple\u015fcu\u0163a village of Vidra commune), while Comuna Ple\u0219cu\u021ba is the Arad County commune held by 1125829595.\"",
+            "property":"name:ron_x_preferred"
+        }
+    ],
     "mps:latitude":46.357981,
     "mps:longitude":22.949098,
     "mz:hierarchy_label":1,
@@ -24,9 +30,6 @@
     ],
     "name:eng_x_preferred":[
         "Ple\u015fcu\u0163a"
-    ],
-    "name:ron_x_preferred":[
-        "Comuna Ple\u0219cu\u021ba"
     ],
     "name:vie_x_preferred":[
         "Plescuta"
@@ -60,7 +63,7 @@
     "wof:lang_x_spoken":[
         "ron"
     ],
-    "wof:lastmodified":1593203770,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ple\u015fcu\u0163a",
     "wof:parent_id":85687697,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:longitude":26.99548,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8585661544851: \"c9701cdb-1ff8-4107-a143-51366a72ff7d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":11.0,
@@ -56,6 +62,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":666666,
+        "ovtr:id":"c9701cdb-1ff8-4107-a143-51366a72ff7d",
         "ro-ancpi:id":37663
     },
     "wof:country":"RO",
@@ -78,7 +85,7 @@
     "wof:lang_x_spoken":[
         "ron"
     ],
-    "wof:lastmodified":1593203512,
+    "wof:lastmodified":1796066469,
     "wof:name":"Slobozia H\u0103ne\u015fti",
     "wof:parent_id":85687777,
     "wof:placetype":"locality",

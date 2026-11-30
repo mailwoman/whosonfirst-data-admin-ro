@@ -15,6 +15,13 @@
     "lbl:longitude":24.36667,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 666767: \"Slatina\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/666767"
+        }
+    ],
     "mps:latitude":44.428942,
     "mps:longitude":24.377054,
     "mz:hierarchy_label":1,
@@ -331,7 +338,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "fct:id":"03a7600c-8f76-11e1-848f-cfd5bf3ef515",
-        "gn:id":666759,
+        "gn:id":666767,
         "gp:id":880581,
         "qs_pg:id":278815,
         "ro-ancpi:id":125356,
@@ -361,7 +368,7 @@
     "wof:lang_x_spoken":[
         "ron"
     ],
-    "wof:lastmodified":1690857997,
+    "wof:lastmodified":1796066469,
     "wof:name":"Slatina",
     "wof:parent_id":85687607,
     "wof:placetype":"locality",

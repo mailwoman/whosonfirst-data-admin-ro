@@ -29,6 +29,12 @@
     "lbl:longitude":22.729281,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8442232278083: \"5b5a69fa-5c85-476d-ba8c-d6209168b719\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":44.889095,
     "mps:longitude":22.729281,
     "mz:hierarchy_label":1,
@@ -60,6 +66,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":668471,
+        "ovtr:id":"5b5a69fa-5c85-476d-ba8c-d6209168b719",
         "ro-ancpi:id":110429
     },
     "wof:country":"RO",
@@ -82,7 +89,7 @@
     "wof:lang_x_spoken":[
         "ron"
     ],
-    "wof:lastmodified":1593203342,
+    "wof:lastmodified":1796066469,
     "wof:name":"Runcu\u015foru",
     "wof:parent_id":85687599,
     "wof:placetype":"locality",

@@ -14,6 +14,24 @@
     "lbl:longitude":26.929058,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1713102679 name=Rimljani language=bos privateuse=preferred: \"These rows translate 'Romans', the people, and are not names of the city of Roman in Neam\u021b.\"",
+            "property":"name:bos_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1713102679 name=\u03a1\u03c9\u03bc\u03b1\u03af\u03bf\u03c2 language=ell privateuse=preferred: \"These rows translate 'Romans', the people, and are not names of the city of Roman in Neam\u021b.\"",
+            "property":"name:ell_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1713102679 name=\u0420\u0438\u043c\u0459\u0430\u043d\u0438 language=srp privateuse=preferred: \"These rows translate 'Romans', the people, and are not names of the city of Roman in Neam\u021b.\"",
+            "property":"name:srp_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1713102679 name=\u7f57\u9a6c\u4eba language=zho privateuse=preferred: \"These rows translate 'Romans', the people, and are not names of the city of Roman in Neam\u021b.\"",
+            "property":"name:zho_x_preferred"
+        }
+    ],
     "mps:latitude":46.928533,
     "mps:longitude":26.929058,
     "mz:hierarchy_label":1,
@@ -28,9 +46,6 @@
     "name:aze_x_preferred":[
         "Roman"
     ],
-    "name:bos_x_preferred":[
-        "Rimljani"
-    ],
     "name:bre_x_preferred":[
         "Roman"
     ],
@@ -42,9 +57,6 @@
     ],
     "name:deu_x_preferred":[
         "Roman"
-    ],
-    "name:ell_x_preferred":[
-        "\u03a1\u03c9\u03bc\u03b1\u03af\u03bf\u03c2"
     ],
     "name:eng_x_preferred":[
         "Roman"
@@ -100,17 +112,11 @@
     "name:spa_x_preferred":[
         "Roman"
     ],
-    "name:srp_x_preferred":[
-        "\u0420\u0438\u043c\u0459\u0430\u043d\u0438"
-    ],
     "name:swe_x_preferred":[
         "Roman"
     ],
     "name:wln_x_preferred":[
         "Roman"
-    ],
-    "name:zho_x_preferred":[
-        "\u7f57\u9a6c\u4eba"
     ],
     "src:geom":"ro-ancpi",
     "src:lbl_centroid":"mapshaper",
@@ -141,7 +147,7 @@
     "wof:lang_x_spoken":[
         "ron"
     ],
-    "wof:lastmodified":1593203573,
+    "wof:lastmodified":1796066469,
     "wof:name":"Roman",
     "wof:parent_id":85687747,
     "wof:placetype":"locality",

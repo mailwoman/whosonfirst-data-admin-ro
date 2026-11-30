@@ -14,6 +14,12 @@
     "lbl:longitude":27.783515,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8479619750348: \"663e397e-9f5a-4d67-b495-c554fc26d8b4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":46.360937,
     "mps:longitude":27.783515,
     "mz:hierarchy_label":1,
@@ -31,6 +37,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "ovtr:id":"663e397e-9f5a-4d67-b495-c554fc26d8b4",
         "ro-ancpi:id":162292
     },
     "wof:country":"RO",
@@ -51,7 +58,7 @@
     "wof:lang_x_spoken":[
         "ron"
     ],
-    "wof:lastmodified":1593203480,
+    "wof:lastmodified":1796066469,
     "wof:name":"Str\u00e2mtura-Mitoc",
     "wof:parent_id":85687743,
     "wof:placetype":"locality",

@@ -15,6 +15,12 @@
     "lbl:longitude":26.553579,
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8747773054674: \"ffec9da3-5a29-4f2a-b47f-38a45a9c5c0f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":44.863928,
     "mps:longitude":26.553579,
     "mz:hierarchy_label":1,
@@ -87,6 +93,7 @@
     "wof:concordances":{
         "gn:id":684286,
         "gp:id":867710,
+        "ovtr:id":"ffec9da3-5a29-4f2a-b47f-38a45a9c5c0f",
         "qs_pg:id":1028235,
         "ro-ancpi:id":132388,
         "wd:id":"Q12083753"
@@ -112,7 +119,7 @@
     "wof:lang_x_spoken":[
         "ron"
     ],
-    "wof:lastmodified":1690857569,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bolde\u015fti",
     "wof:parent_id":85687661,
     "wof:placetype":"locality",

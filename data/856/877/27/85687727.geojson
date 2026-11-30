@@ -42,6 +42,18 @@
     "lbl:latitude":46.815183,
     "lbl:longitude":23.744517,
     "lbl:min_zoom":8.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 681291: \"Cluj County\"",
+            "property":"name:eng_x_variant",
+            "url":"https://www.geonames.org/681291"
+        },
+        {
+            "citation":"GeoNames row 681291: \"Jude\u021bul Cluj\"",
+            "property":"name:ron_x_variant",
+            "url":"https://www.geonames.org/681291"
+        }
+    ],
     "mps:latitude":46.815183,
     "mps:longitude":23.744517,
     "mz:hierarchy_label":1,
@@ -58,6 +70,9 @@
     "name:eng_x_preferred":[
         "Cluj"
     ],
+    "name:eng_x_variant":[
+        "Cluj County"
+    ],
     "name:fra_x_preferred":[
         "Cluj"
     ],
@@ -69,6 +84,9 @@
     ],
     "name:rom_x_preferred":[
         "Cluj"
+    ],
+    "name:ron_x_variant":[
+        "Jude\u021bul Cluj"
     ],
     "ne:abbrev":"",
     "ne:adm0_a3":"ROU",
@@ -193,7 +211,7 @@
     "wof:lang_x_spoken":[
         "ron"
     ],
-    "wof:lastmodified":1695885314,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cluj",
     "wof:parent_id":85633745,
     "wof:placetype":"region",

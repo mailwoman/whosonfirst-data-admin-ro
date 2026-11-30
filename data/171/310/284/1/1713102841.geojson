@@ -14,6 +14,40 @@
     "lbl:longitude":24.414965,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1713102841 name=Glimmergruppe language=deu privateuse=preferred: \"These rows are translations of the mineral mica, not names of the Mure\u015f commune Mica (Hungarian Mikefalva).\"",
+            "property":"name:deu_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1713102841 name=\u0421\u043b\u044e\u0434\u044b language=bel privateuse=preferred: \"These rows are translations of the mineral mica, not names of the Mure\u015f commune Mica (Hungarian Mikefalva).\"",
+            "property":"name:bel_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1713102841 name=\u0421\u043b\u044e\u0434\u044b language=rus privateuse=preferred: \"These rows are translations of the mineral mica, not names of the Mure\u015f commune Mica (Hungarian Mikefalva).\"",
+            "property":"name:rus_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1713102841 name=Mika language=eus privateuse=preferred: \"These rows are translations of the mineral mica, not names of the Mure\u015f commune Mica (Hungarian Mikefalva).\"",
+            "property":"name:eus_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1713102841 name=Mika language=ind privateuse=preferred: \"These rows are translations of the mineral mica, not names of the Mure\u015f commune Mica (Hungarian Mikefalva).\"",
+            "property":"name:ind_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1713102841 name=Mika language=msa privateuse=preferred: \"These rows are translations of the mineral mica, not names of the Mure\u015f commune Mica (Hungarian Mikefalva).\"",
+            "property":"name:msa_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1713102841 name=Mika language=tur privateuse=preferred: \"These rows are translations of the mineral mica, not names of the Mure\u015f commune Mica (Hungarian Mikefalva).\"",
+            "property":"name:tur_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1713102841 name=Mic\u0103 language=ron privateuse=preferred: \"These rows are translations of the mineral mica, not names of the Mure\u015f commune Mica (Hungarian Mikefalva).\"",
+            "property":"name:ron_x_preferred"
+        }
+    ],
     "mps:latitude":46.369636,
     "mps:longitude":24.414965,
     "mz:hierarchy_label":1,
@@ -24,9 +58,6 @@
     ],
     "name:ast_x_preferred":[
         "Mica"
-    ],
-    "name:bel_x_preferred":[
-        "\u0421\u043b\u044e\u0434\u044b"
     ],
     "name:ben_x_preferred":[
         "\u0985\u09ad\u09cd\u09b0"
@@ -46,9 +77,6 @@
     "name:dan_x_preferred":[
         "Glimmer"
     ],
-    "name:deu_x_preferred":[
-        "Glimmergruppe"
-    ],
     "name:ell_x_preferred":[
         "\u039c\u03b1\u03c1\u03bc\u03b1\u03c1\u03c5\u03b3\u03af\u03b5\u03c2"
     ],
@@ -60,9 +88,6 @@
     ],
     "name:est_x_preferred":[
         "Vilgud"
-    ],
-    "name:eus_x_preferred":[
-        "Mika"
     ],
     "name:fas_x_preferred":[
         "\u0645\u06cc\u06a9\u0627"
@@ -91,9 +116,6 @@
     "name:ido_x_preferred":[
         "Mikao"
     ],
-    "name:ind_x_preferred":[
-        "Mika"
-    ],
     "name:isl_x_preferred":[
         "Glimmer"
     ],
@@ -120,9 +142,6 @@
     ],
     "name:mkd_x_preferred":[
         "\u041c\u0438\u043a\u0430\u0448\u0438\u0441\u0442"
-    ],
-    "name:msa_x_preferred":[
-        "Mika"
     ],
     "name:nah_x_preferred":[
         "M\u0113tzcuitlatl"
@@ -154,12 +173,6 @@
     "name:por_x_preferred":[
         "Mica"
     ],
-    "name:ron_x_preferred":[
-        "Mic\u0103"
-    ],
-    "name:rus_x_preferred":[
-        "\u0421\u043b\u044e\u0434\u044b"
-    ],
     "name:sah_x_preferred":[
         "\u0421\u04af\u043b\u04af\u04af\u0434\u044d"
     ],
@@ -189,9 +202,6 @@
     ],
     "name:tha_x_preferred":[
         "\u0e44\u0e21\u0e01\u0e32"
-    ],
-    "name:tur_x_preferred":[
-        "Mika"
     ],
     "name:ukr_x_preferred":[
         "\u0421\u043b\u044e\u0434\u0430"
@@ -234,7 +244,7 @@
     "wof:lang_x_spoken":[
         "ron"
     ],
-    "wof:lastmodified":1617131360,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mica",
     "wof:parent_id":85687719,
     "wof:placetype":"locality",

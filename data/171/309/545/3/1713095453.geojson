@@ -25,6 +25,13 @@
     "lbl:latitude":44.437461,
     "lbl:longitude":26.038602,
     "lbl:max_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 11048323: \"Sector 6\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/11048323"
+        }
+    ],
     "mps:latitude":44.437461,
     "mps:longitude":26.038602,
     "mz:hierarchy_label":1,
@@ -49,6 +56,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":11048323,
         "ro-ancpi:id":179196
     },
     "wof:country":"RO",
@@ -70,7 +78,7 @@
     "wof:lang_x_spoken":[
         "ron"
     ],
-    "wof:lastmodified":1617131483,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sector 6",
     "wof:parent_id":101751949,
     "wof:placetype":"borough",

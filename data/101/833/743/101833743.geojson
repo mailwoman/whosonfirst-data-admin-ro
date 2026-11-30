@@ -15,6 +15,12 @@
     "lbl:longitude":26.84706,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8674590344462: \"2076863b-0899-40e9-8fbd-81cb9fd8e954\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":47.434285,
     "mps:longitude":26.84706,
     "mz:hierarchy_label":1,
@@ -80,6 +86,7 @@
     "wof:concordances":{
         "gn:id":670769,
         "gp:id":877628,
+        "ovtr:id":"2076863b-0899-40e9-8fbd-81cb9fd8e954",
         "qs_pg:id":1279132,
         "ro-ancpi:id":95373,
         "wd:id":"Q12140571"
@@ -104,7 +111,7 @@
     "wof:lang_x_spoken":[
         "ron"
     ],
-    "wof:lastmodified":1690857752,
+    "wof:lastmodified":1796066469,
     "wof:name":"P\u00e2rcovaci",
     "wof:parent_id":85687769,
     "wof:placetype":"locality",
